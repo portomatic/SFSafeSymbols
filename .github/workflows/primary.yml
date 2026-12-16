@@ -29,7 +29,7 @@ jobs:
   test-ios:
     needs: xcodes-config
     name: Xcode ${{ matrix.xcode }} • iOS ${{ matrix.config.os }}
-    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'xcode-27' || 'macos-26' }}
+    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'macarm-macos-26' || 'macarm-macos-26' }}
     timeout-minutes: 60
     strategy:
       fail-fast: false
@@ -78,7 +78,7 @@ jobs:
   test-tvos:
     needs: xcodes-config
     name: Xcode ${{ matrix.xcode }} • tvOS ${{ matrix.config.os }}
-    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'xcode-27' || 'macos-26' }}
+    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'macarm-macos-26' || 'macarm-macos-26' }}
     timeout-minutes: 60
     strategy:
       fail-fast: false
@@ -111,7 +111,7 @@ jobs:
   test-watchos:
     needs: xcodes-config
     name: Xcode ${{ matrix.xcode }} • watchOS ${{ matrix.config.os }}
-    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'xcode-27' || 'macos-26' }}
+    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'macarm-macos-26' || 'macarm-macos-26' }}
     timeout-minutes: 60
     strategy:
       fail-fast: false
@@ -144,7 +144,7 @@ jobs:
   test-visionos:
     needs: xcodes-config
     name: Xcode ${{ matrix.xcode }} • visionOS ${{ matrix.config.os }}
-    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'xcode-27' || 'macos-26' }}
+    runs-on: ${{ startsWith(matrix.xcode, '27.') && 'macarm-macos-26' || 'macarm-macos-26' }}
     timeout-minutes: 120
     strategy:
       fail-fast: false
